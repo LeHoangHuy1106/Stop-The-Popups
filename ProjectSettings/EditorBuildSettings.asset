@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Loading.unity
+    guid: 3fc8acdd13e6c734bafef6554d6fdbcd
+  - enabled: 1
+    path: Assets/Scenes/Home.unity
+    guid: 54d650704e601e74cb212b575e3ba136
+  - enabled: 1
+    path: Assets/Scenes/GameScene.unity
+    guid: a804bbec403265d47b5335b45f553f03
+  m_configObjects:
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 4f1ebdd0e04036742a3d9e40adf4f069, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: cc3437e03f6eba8498e7f82d33c29544, type: 2}

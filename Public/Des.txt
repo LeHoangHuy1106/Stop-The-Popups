@@ -1,0 +1,36 @@
+# Stop The Popups
+
+## About The Game
+
+Stop The Popups is a cute and chaotic casual mobile game where players must quickly close endless popup windows appearing on a smartphone screen.
+
+Inspired by the overwhelming feeling of notifications and ads flooding your phone, the game delivers a fun yet challenging experience as the screen becomes more crowded over time.
+
+With adorable pastel visuals, soft animations, and charming popup designs, Stop The Popups offers relaxing aesthetics combined with fast-paced gameplay.
+
+---
+
+## Gameplay
+
+* Popups will continuously appear on the screen.
+* Each popup has its own countdown timer.
+* Players must wait until the “X” button becomes available, then tap to close the popup and earn points.
+* The longer you survive, the faster and more chaotic the game becomes.
+* Reach the required popup count to earn extra time.
+* Difficulty and popup spawn speed increase as your score gets higher.
+
+---
+
+## Features
+
+* Simple but addictive gameplay.
+* Cute pastel kawaii art style.
+* Smooth and satisfying UI animations.
+* Increasing difficulty for endless challenge.
+* Suitable for players of all ages.
+
+---
+
+## Goal
+
+Survive as long as possible, close as many popups as you can, and achieve the highest score!
