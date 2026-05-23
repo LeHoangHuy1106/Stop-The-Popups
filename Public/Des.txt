@@ -1,36 +1,21 @@
-# Stop The Popups
+Phone Passcode Challenge is a fun and addictive memory puzzle game inspired by phone unlock passcodes.
+Your mission is simple: memorize the highlighted tiles before they disappear, then tap the correct tiles to unlock the phone.
 
-## About The Game
+The gameplay starts easy, but as you progress:
 
-Stop The Popups is a cute and chaotic casual mobile game where players must quickly close endless popup windows appearing on a smartphone screen.
+more tiles must be remembered
+observation time becomes shorter
+the grid size increases with difficulty
 
-Inspired by the overwhelming feeling of notifications and ads flooding your phone, the game delivers a fun yet challenging experience as the screen becomes more crowded over time.
+One wrong tap costs a life, so stay focused and try to complete each level with as many lives remaining as possible to achieve the highest score!
 
-With adorable pastel visuals, soft animations, and charming popup designs, Stop The Popups offers relaxing aesthetics combined with fast-paced gameplay.
+Features:
 
----
+Simple yet highly addictive gameplay
+Inspired by phone passcode unlocking challenges
+Cute and relaxing pastel visuals
+Train your memory and reflexes
+Hundreds of increasingly difficult levels
 
-## Gameplay
-
-* Popups will continuously appear on the screen.
-* Each popup has its own countdown timer.
-* Players must wait until the “X” button becomes available, then tap to close the popup and earn points.
-* The longer you survive, the faster and more chaotic the game becomes.
-* Reach the required popup count to earn extra time.
-* Difficulty and popup spawn speed increase as your score gets higher.
-
----
-
-## Features
-
-* Simple but addictive gameplay.
-* Cute pastel kawaii art style.
-* Smooth and satisfying UI animations.
-* Increasing difficulty for endless challenge.
-* Suitable for players of all ages.
-
----
-
-## Goal
-
-Survive as long as possible, close as many popups as you can, and achieve the highest score!
+Do you have what it takes to remember every passcode?
+Play Phone Passcode Challenge now!

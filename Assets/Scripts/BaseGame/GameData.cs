@@ -7,6 +7,9 @@ public class GameData : MonoBehaviour
     private const string HIGH_SCORE_KEY =
         "HIGH_SCORE";
 
+    private const string LEVEL_KEY =
+        "LEVEL";
+
     private void Awake()
     {
         if (Instance == null)
@@ -29,12 +32,44 @@ public class GameData : MonoBehaviour
     {
         get
         {
-            return PlayerPrefs.GetInt(HIGH_SCORE_KEY, 0);
+            return PlayerPrefs.GetInt(
+                HIGH_SCORE_KEY,
+                0
+            );
         }
 
         private set
         {
-            PlayerPrefs.SetInt(HIGH_SCORE_KEY, value);
+            PlayerPrefs.SetInt(
+                HIGH_SCORE_KEY,
+                value
+            );
+
+            PlayerPrefs.Save();
+        }
+    }
+
+    // =========================
+    // LEVEL
+    // =========================
+
+    public int Level
+    {
+        get
+        {
+            return PlayerPrefs.GetInt(
+                LEVEL_KEY,
+                0
+            );
+        }
+
+        set
+        {
+            PlayerPrefs.SetInt(
+                LEVEL_KEY,
+                value
+            );
+
             PlayerPrefs.Save();
         }
     }
@@ -49,5 +84,15 @@ public class GameData : MonoBehaviour
         {
             HighScore = score;
         }
+    }
+
+    public void NextLevel()
+    {
+        Level++;
+    }
+
+    public void ResetLevel()
+    {
+        Level = 0;
     }
 }
